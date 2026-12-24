@@ -1,4 +1,4 @@
-# Algoritmos de Búsqueda II — Ejercicios resueltos
+# Algoritmos de Búsqueda II - Ejercicios resueltos
 
 Código que resuelve los ejercicios propuestos de la asignatura **Algoritmos de Búsqueda II**:
 
@@ -11,7 +11,7 @@ Código que resuelve los ejercicios propuestos de la asignatura **Algoritmos de 
 
 Cada programa hace dos cosas:
 
-1. **Reproduce la traza calculada a mano** en el documento de soluciones (*Ejercicios resueltos — Algoritmos de Búsqueda II*, https://hdl.handle.net/10115/544177). Usa los mismos datos, los mismos parámetros y los mismos números aleatorios declarados, e imprime todas las tablas intermedias. Así el alumnado puede comprobar cada paso.
+1. **Reproduce la traza calculada a mano** en el documento de soluciones (*Ejercicios resueltos - Algoritmos de Búsqueda II*, https://hdl.handle.net/10115/544177). Usa los mismos datos, los mismos parámetros y los mismos números aleatorios declarados, e imprime todas las tablas intermedias. Así el alumnado puede comprobar cada paso.
 2. **Ejecuta el algoritmo completo** con una semilla fija y muestra la evolución de la mejor solución. También prueba con 10 semillas para ver la variabilidad.
 
 - **Autores:** Sergio Cavero Díaz, José Manuel Colmenar Verdugo, Eduardo García Pardo, Javier Yuste Moure
