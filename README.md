@@ -14,7 +14,7 @@ Cada programa hace dos cosas:
 1. **Reproduce la traza calculada a mano** en el documento de soluciones (*Ejercicios resueltos — Algoritmos de Búsqueda II*, https://hdl.handle.net/10115/544177). Usa los mismos datos, los mismos parámetros y los mismos números aleatorios declarados, e imprime todas las tablas intermedias. Así el alumnado puede comprobar cada paso.
 2. **Ejecuta el algoritmo completo** con una semilla fija y muestra la evolución de la mejor solución. También prueba con 10 semillas para ver la variabilidad.
 
-- **Autores:** Sergio Cavero Díaz, José Manuel Colmenar Verdugo, Eduardo García Pardo, Javier Yuste Moure <!-- [REVISAR] -->
+- **Autores:** Sergio Cavero Díaz, José Manuel Colmenar Verdugo, Eduardo García Pardo, Javier Yuste Moure
 - **Fecha:** diciembre de 2026
 - **Asignatura:** Algoritmos de Búsqueda II
 - **Titulación:** Grado en Inteligencia Artificial, Universidad Rey Juan Carlos
@@ -95,5 +95,5 @@ En los dos problemas de ACO: α = 1, β = 2, ρ = 0,1 (evaporación del 10 %) y 
 
 ## Uso de inteligencia artificial
 
-Este código se ha generado con ayuda de Claude, un modelo de inteligencia artificial de Anthropic, y ha sido revisado por los autores. <!-- [REVISAR] -->
+Este código se ha generado con ayuda de Claude, un modelo de inteligencia artificial de Anthropic, y ha sido revisado por los autores.
 Los resultados de cada programa se han contrastado con los cálculos del documento de soluciones.
