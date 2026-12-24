@@ -11,14 +11,14 @@ Código que resuelve los ejercicios propuestos de la asignatura **Algoritmos de 
 
 Cada programa hace dos cosas:
 
-1. **Reproduce la traza calculada a mano** en el documento de soluciones (*Ejercicios resueltos — Algoritmos de Búsqueda II*). Usa los mismos datos, los mismos parámetros y los mismos números aleatorios declarados, e imprime todas las tablas intermedias. Así el alumnado puede comprobar cada paso.
+1. **Reproduce la traza calculada a mano** en el documento de soluciones (*Ejercicios resueltos — Algoritmos de Búsqueda II*, https://hdl.handle.net/10115/544177). Usa los mismos datos, los mismos parámetros y los mismos números aleatorios declarados, e imprime todas las tablas intermedias. Así el alumnado puede comprobar cada paso.
 2. **Ejecuta el algoritmo completo** con una semilla fija y muestra la evolución de la mejor solución. También prueba con 10 semillas para ver la variabilidad.
 
 - **Autores:** Sergio Cavero Díaz, José Manuel Colmenar Verdugo, Eduardo García Pardo, Javier Yuste Moure <!-- [REVISAR] -->
 - **Fecha:** diciembre de 2026
 - **Asignatura:** Algoritmos de Búsqueda II
 - **Titulación:** Grado en Inteligencia Artificial, Universidad Rey Juan Carlos
-- **Depósito:** BURJC Digital (https://burjcdigital.urjc.es) y Software Heritage <!-- [HANDLE PENDIENTE] -->
+- **Depósito:** BURJC Digital (https://burjcdigital.urjc.es), handle https://hdl.handle.net/10115/544177, y Software Heritage
 - **Licencia:** MIT (véase [LICENSE](LICENSE))
 
 *Material docente en abierto de la Universidad Rey Juan Carlos.*
