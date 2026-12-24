@@ -93,7 +93,6 @@ src/main/java/es/urjc/abii/
 
 En los dos problemas de ACO: α = 1, β = 2, ρ = 0,1 (evaporación del 10 %) y τ0 = 1. En el TSP, Q = 100; en la mochila, el depósito es V/Q con Q = 30, la suma de los valores.
 
-## Uso de inteligencia artificial
+---
 
-Este código se ha generado con ayuda de Claude, un modelo de inteligencia artificial de Anthropic, y ha sido revisado por los autores.
-Los resultados de cada programa se han contrastado con los cálculos del documento de soluciones.
+Para la elaboración del código se han usado asistentes de programación que utilizan inteligencia artificial.
